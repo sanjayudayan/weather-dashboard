@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather Dashboard - Sanjay U</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <h1>Weather dashboard</h1>
+
+    <form id="form" autocomplete="off">
+      <label for="city" class="sr">City name</label>
+      <input id="city" type="text" placeholder="Search a city, e.g. Chennai" maxlength="60">
+      <button id="go" type="submit">Search</button>
+    </form>
+
+    <p id="status" role="status" aria-live="polite">Search for a city to see its weather.</p>
+
+    <section id="current" class="current" hidden aria-label="Current weather"></section>
+
+    <section id="forecastWrap" hidden>
+      <h2>5-day forecast</h2>
+      <div id="forecast" class="forecast"></div>
+    </section>
+
+    <p class="credit">Weather data from Open-Meteo.com</p>
+  </main>
+</body>
+</html>
